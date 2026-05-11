@@ -1,0 +1,9 @@
+com\resilientapi\mainapi\MainApiApplication.class
+com\resilientapi\mainapi\FakeClientResponse.class
+com\resilientapi\mainapi\ApiErrorResponse.class
+com\resilientapi\mainapi\ClientConsultationResponse.class
+com\resilientapi\mainapi\GlobalExceptionHandler.class
+com\resilientapi\mainapi\MainApiConfig.class
+com\resilientapi\mainapi\RequestLoggingFilter.class
+com\resilientapi\mainapi\ClientConsultationController.class
+com\resilientapi\mainapi\ExternalClientService.class
